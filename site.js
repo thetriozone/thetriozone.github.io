@@ -10,3 +10,5 @@ const auto=()=>{clearInterval(t);t=setInterval(()=>go(i+1),6000)};
 g.querySelector('.prev').onclick=()=>{go(i-1);auto()};g.querySelector('.next').onclick=()=>{go(i+1);auto()};
 th.forEach((b,k)=>b.onclick=()=>{go(k);auto()});auto();});
 document.querySelectorAll('.gslides').forEach(s=>{let x0=null;s.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});s.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40){s.closest('.guards').querySelector(dx<0?'.next':'.prev').click()}},{passive:true})});
+document.querySelectorAll('.cd').forEach(c=>{const to=new Date(c.dataset.to).getTime(),b=c.querySelectorAll('b');const tick=()=>{let d=Math.max(0,to-Date.now())/1000;const v=[d/86400,d%86400/3600,d%3600/60,d%60].map(x=>String(Math.floor(x)).padStart(2,'0'));b.forEach((e,i)=>e.textContent=v[i]);if(d<=0){c.outerHTML='<small class="out">OUT NOW!</small>'}};tick();setInterval(tick,1000)});
+document.querySelectorAll('.bgvid').forEach(v=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.remove()}});
