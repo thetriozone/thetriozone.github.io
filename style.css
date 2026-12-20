@@ -196,3 +196,5 @@ img{max-width:100%;height:auto}
 @keyframes aur3{0%{transform:translateX(-15%);opacity:0}50%{opacity:.35}100%{transform:translateX(15%);opacity:0}}
 .llhero .snow{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.llhero .aurora i{animation:none;opacity:.2}.llhero .snow{display:none}}
+.llhero .bgvid{opacity:1}.llhero .bg{display:none}
+.llhero:has(.bgvid)::before{background:linear-gradient(90deg,rgba(9,11,22,.55),rgba(9,11,22,.1) 55%,rgba(9,11,22,0)),linear-gradient(0deg,rgba(9,11,22,.85),rgba(9,11,22,0) 45%)}
