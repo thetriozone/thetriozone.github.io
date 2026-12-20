@@ -4,3 +4,8 @@ document.querySelectorAll('.sec-head,.card,.gallery figure,.about>*,.stats>*,.wo
 const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt="">';document.body.appendChild(lb);lb.onclick=()=>lb.classList.remove('on');
 document.querySelectorAll('.gallery img').forEach(i=>{i.style.cursor='zoom-in';i.onclick=()=>{lb.firstChild.src=i.src;lb.classList.add('on')}});
 addEventListener('scroll',()=>document.querySelector('.nav').classList.toggle('solid',scrollY>40),{passive:true});
+document.querySelectorAll('.guards').forEach(g=>{const sl=[...g.querySelectorAll('.gs')],th=[...g.querySelectorAll('.gt')];let i=0,t;
+const go=n=>{i=(n+sl.length)%sl.length;sl.forEach((x,k)=>x.classList.toggle('on',k==i));th.forEach((x,k)=>x.classList.toggle('on',k==i))};
+const auto=()=>{clearInterval(t);t=setInterval(()=>go(i+1),6000)};
+g.querySelector('.prev').onclick=()=>{go(i-1);auto()};g.querySelector('.next').onclick=()=>{go(i+1);auto()};
+th.forEach((b,k)=>b.onclick=()=>{go(k);auto()});auto();});
