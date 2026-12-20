@@ -185,3 +185,14 @@ img{max-width:100%;height:auto}
 .nbody{padding:20px 22px 24px}.nbody time{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#3ee6c1;font-weight:700}
 .nbody h3{font-family:Cinzel,serif;font-size:22px;margin:8px 0 8px}.nbody p{color:#c9c3d6;font-size:15.5px;line-height:1.6}.nbody a{color:#ffcb47}
 @media(max-width:900px){.newsgrid{grid-template-columns:1fr}.cd span{min-width:50px}.cd span b{font-size:22px}}
+/* ---- pass 6: living Last Light header ---- */
+.llhero .aurora{position:absolute;left:0;right:0;top:0;height:55%;z-index:1;pointer-events:none;mix-blend-mode:screen;overflow:hidden}
+.llhero .aurora i{position:absolute;left:-25%;width:150%;height:60%;border-radius:50%;filter:blur(38px);will-change:transform,opacity}
+.llhero .aurora i:nth-child(1){top:2%;background:linear-gradient(90deg,transparent 5%,#2fe39a 30%,#4fd8ff 50%,#2fe39a 70%,transparent 95%);animation:aur1 13s ease-in-out infinite alternate}
+.llhero .aurora i:nth-child(2){top:22%;height:45%;background:linear-gradient(90deg,transparent 10%,#a66bff 35%,#ff6fd8 55%,#6f7bff 78%,transparent 95%);animation:aur2 17s ease-in-out infinite alternate}
+.llhero .aurora i:nth-child(3){top:10%;height:35%;background:linear-gradient(90deg,transparent 20%,#7dffcf 45%,transparent 70%);animation:aur3 9s ease-in-out infinite alternate}
+@keyframes aur1{0%{transform:translateX(-7%) skewY(-5deg) scaleY(.75);opacity:.18}50%{opacity:.42}100%{transform:translateX(7%) skewY(4deg) scaleY(1.2);opacity:.26}}
+@keyframes aur2{0%{transform:translateX(6%) skewY(4deg) scaleY(1.1);opacity:.14}50%{opacity:.32}100%{transform:translateX(-6%) skewY(-3deg) scaleY(.8);opacity:.2}}
+@keyframes aur3{0%{transform:translateX(-15%);opacity:0}50%{opacity:.35}100%{transform:translateX(15%);opacity:0}}
+.llhero .snow{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.llhero .aurora i{animation:none;opacity:.2}.llhero .snow{display:none}}
