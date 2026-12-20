@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('tz_intro')||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('nointro')}catch(e){}</script>
 <title>Press kit – LAST LIGHT | The Trio Zone</title>
 <meta name="description" content="Press kit for LAST LIGHT by The Trio Zone: fact sheet, description, logo, key art, icon and screenshots.">
 <link rel="canonical" href="https://thetriozone.github.io/press.html">
@@ -21,14 +22,17 @@
 <meta name="apple-mobile-web-app-title" content="The Trio Zone">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=20">
 
 </head>
-<body>
-<header class="nav"><div class="wrap"><a class="brand" href="./">THE TRIO <span>ZONE</span></a><nav><ul><li class="hide"><a href="./">Home</a></li><li><a href="last-light.html">Last Light</a></li><li><a href="season-burst.html">Season Burst</a></li><li class="hide"><a href="press.html" class=on>Press</a></li><li class="hide"><a href="./#about">About</a></li></ul></nav></div></header>
-<main>
+<body class="t-home">
+<a class="skip" href="#main">Skip to content</a>
+<div id="intro" aria-hidden="true"><div class="in-logo"><i class="in-flame"></i><b>THE TRIO <em>ZONE</em></b><small>Independent games</small></div></div>
+<header class="nav"><div class="wrap"><a class="brand" href="./">THE TRIO <span>ZONE</span></a><nav aria-label="Main"><ul><li class="hide"><a href="./">Home</a></li><li><a href="last-light.html">Last Light</a></li><li><a href="season-burst.html">Season Burst</a></li><li class="hide"><a href="press.html" class=on aria-current=page>Press</a></li><li class="hide"><a href="./#about">About</a></li></ul></nav></div></header>
+<main id="main">
 <section style="padding-top:80px"><div class="wrap">
-<div class="sec-head"><div class="eyebrow">Press kit</div><h2>LAST LIGHT</h2><p>Everything you need to write about or make a video of LAST LIGHT. You are welcome to use these images.</p></div>
+<div class="sec-head"><div class="eyebrow">Press kit</div><h2>LAST LIGHT</h2><p>Everything you need to write about or make a video of LAST LIGHT. You are welcome to use these images.</p>
+<p class="zip"><a class="btn gold" href="press/LAST_LIGHT_press_kit.zip" download>&darr; Download everything (ZIP, 4 MB)</a></p></div>
 <div class="kit">
 <dl class="facts"><dt>Developer</dt><dd>The Trio Zone (independent)</dd><dt>Platform</dt><dd>Android (Google Play)</dd><dt>Price</dt><dd>Free, with optional purchases and ads</dd><dt>Genre</dt><dd>Action adventure, platformer</dd><dt>Content</dt><dd>8 worlds, 160 levels, 8 guardians, 2 endings</dd><dt>Languages</dt><dd>21 languages (English, Arabic, Chinese, Filipino, French, German, Hebrew, Hindi, Indonesian, Italian, Japanese, Korean, Malay, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Ukrainian, Vietnamese)</dd><dt>Links</dt><dd><a href="https://play.google.com/store/apps/details?id=com.thetriozone.lastlight" target="_blank" rel="noopener">Google Play</a> · <a href="https://youtu.be/05y4wWiwCok" target="_blank" rel="noopener">Trailer</a></dd></dl>
 <div class="facts" style="grid-column:span 2"><dt>Short description</dt><dd>Run, jump, fly and strike through 8 worlds to carry the last flame home.</dd>
@@ -40,8 +44,9 @@
 </main>
 <footer><div class="wrap">
 <div><div class="brand">THE TRIO <span>ZONE</span></div><div class="small">Independent games.</div><div class="small">© 2026 The Trio Zone. Google Play and the Google Play logo are trademarks of Google LLC.</div></div>
-<nav><a href="last-light.html">Last Light</a><a href="press.html">Press kit</a><a href="https://docs.google.com/document/d/e/2PACX-1vT970GWOMSracrDlqm1HSpEVVyNTILhAq--QYi29xm_SRbh8CKojL_bN9xOAhYuGADEgG1StlEc07_L/pub" target="_blank" rel="noopener">Privacy policy</a><a href="https://www.youtube.com/@TheTrioZone-q8t" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@thetriozoneentertainment" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/profile.php?id=61594397597959" target="_blank" rel="noopener">Facebook</a></nav>
+<nav aria-label="Footer"><a href="last-light.html">Last Light</a><a href="season-burst.html">Season Burst</a><a href="press.html">Press kit</a><a href="https://docs.google.com/document/d/e/2PACX-1vT970GWOMSracrDlqm1HSpEVVyNTILhAq--QYi29xm_SRbh8CKojL_bN9xOAhYuGADEgG1StlEc07_L/pub" target="_blank" rel="noopener">Privacy policy</a><a href="https://www.youtube.com/@TheTrioZone-q8t" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@thetriozoneentertainment" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/profile.php?id=61594397597959" target="_blank" rel="noopener">Facebook</a></nav>
 </div></footer>
-<script src="site.js?v=11" defer></script>
+<button class="music" type="button" data-src="audio/ll_theme.mp3" aria-pressed="false" aria-label="Play music"><span class="mi" aria-hidden="true">&#9835;</span><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="ml">Music</span></button>
+<script src="site.js?v=20" defer></script>
 </body>
 </html>

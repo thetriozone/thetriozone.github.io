@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('tz_intro')||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('nointro')}catch(e){}</script>
 <title>The Trio Zone | Independent game studio – LAST LIGHT</title>
-<meta name="description" content="The Trio Zone is an independent game studio. Our game LAST LIGHT, an action adventure with 8 worlds, 160 levels and 8 giant guardians, is free on Google Play.">
+<meta name="description" content="The Trio Zone is an independent game studio. Our game LAST LIGHT, an action adventure with 8 worlds, 160 levels and 8 giant guardians, is free on Google Play. Next: Season Burst.">
 <link rel="canonical" href="https://thetriozone.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Trio Zone">
 <meta property="og:title" content="The Trio Zone | Independent game studio – LAST LIGHT">
-<meta property="og:description" content="The Trio Zone is an independent game studio. Our game LAST LIGHT, an action adventure with 8 worlds, 160 levels and 8 giant guardians, is free on Google Play.">
+<meta property="og:description" content="The Trio Zone is an independent game studio. Our game LAST LIGHT, an action adventure with 8 worlds, 160 levels and 8 giant guardians, is free on Google Play. Next: Season Burst.">
 <meta property="og:url" content="https://thetriozone.github.io/">
 <meta property="og:image" content="https://thetriozone.github.io/img/ll_banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,57 +22,71 @@
 <meta name="apple-mobile-web-app-title" content="The Trio Zone">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=20">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"The Trio Zone","url":"https://thetriozone.github.io/","logo":"https://thetriozone.github.io/img/ll_icon.png","sameAs":["https://www.youtube.com/@TheTrioZone-q8t","https://www.tiktok.com/@thetriozoneentertainment","https://www.facebook.com/profile.php?id=61594397597959"]}</script>
+<link rel="preload" as="image" href="img/hero_home.jpg" fetchpriority="high">
 </head>
-<body>
-<header class="nav"><div class="wrap"><a class="brand" href="./">THE TRIO <span>ZONE</span></a><nav><ul><li class="hide"><a href="./" class=on>Home</a></li><li><a href="last-light.html">Last Light</a></li><li><a href="season-burst.html">Season Burst</a></li><li class="hide"><a href="press.html">Press</a></li><li class="hide"><a href="./#about">About</a></li></ul></nav></div></header>
-<main>
-<section class="hero"><div class="bg" style="background-image:url(img/hero_home.jpg)"></div><video class="bgvid" autoplay muted loop playsinline preload="metadata" poster="img/hero_loop.jpg" aria-hidden="true"><source src="img/hero_loop.mp4" type="video/mp4"></video><div class="wrap">
+<body class="t-home">
+<a class="skip" href="#main">Skip to content</a>
+<div id="intro" aria-hidden="true"><div class="in-logo"><i class="in-flame"></i><b>THE TRIO <em>ZONE</em></b><small>Independent games</small></div></div>
+<header class="nav"><div class="wrap"><a class="brand" href="./">THE TRIO <span>ZONE</span></a><nav aria-label="Main"><ul><li class="hide"><a href="./" class=on aria-current=page>Home</a></li><li><a href="last-light.html">Last Light</a></li><li><a href="season-burst.html">Season Burst</a></li><li class="hide"><a href="press.html">Press</a></li><li class="hide"><a href="./#about">About</a></li></ul></nav></div></header>
+<main id="main">
+<section class="hero show" aria-label="Our games">
+<div class="hbg">
+<div class="scene s-ll on" data-par=".22"><div class="bg" style="background-image:url(img/hero_home.jpg)"></div><video class="bgvid" autoplay muted loop playsinline preload="metadata" poster="img/hero_loop.jpg" aria-hidden="true"><source src="img/hero_loop.mp4" type="video/mp4"></video></div>
+<div class="scene s-sb" data-par=".22"><div class="bg" style="background-image:url(img/sb/bg_soft.jpg)"></div></div>
+</div>
+<div class="pops" aria-hidden="true"><div class="pop p-ll"><img src="img/hero_cut.png" alt="" width="1100" height="732"></div><div class="pop p-sb"><img src="img/sb/team.webp" alt="" width="1265" height="820"></div></div>
+<div class="wrap">
 <div class="eyebrow">Independent game studio</div>
 <h1>Worlds worth<br>getting lost in.</h1>
-<p class="lead">We make hand-crafted games with big adventures, giant bosses and a lot of heart.</p>
-<div class="cta"><a class="btn gold" href="last-light.html">Discover Last Light</a><a class="badge" href="https://play.google.com/store/apps/details?id=com.thetriozone.lastlight" target="_blank" rel="noopener"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="186" height="72"></a></div>
-</div><img class="hero-cut" src="img/hero_cut.png" alt="The hero of LAST LIGHT jumping with a sword" width="1100" height="900"><div class="embers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><svg class="peaks" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V70l90-40 70 30 110-55 90 50 80-25 120 45 100-60 110 55 90-30 120 40 100-50 110 45 80-20 80 30v65z"/></svg></section>
+<p class="lead">Hand-crafted games with big adventures, giant bosses and a lot of heart.</p>
+<div class="now">
+<div class="ng on"><span class="tag">Out now · Android</span><img class="nlogo" src="img/ll_logo.png" alt="LAST LIGHT" width="1200" height="300"><div class="cta"><a class="btn gold" href="last-light.html">Discover Last Light</a><a class="badge" href="https://play.google.com/store/apps/details?id=com.thetriozone.lastlight" target="_blank" rel="noopener"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="186" height="72"></a></div></div>
+<div class="ng"><span class="tag soon">Coming 20 February 2027</span><span class="nname">Season Burst</span><div class="cd" data-to="2027-02-20T16:00:00Z" role="timer" aria-label="Time until Season Burst comes out"><span><b>--</b>days</span><span><b>--</b>hours</span><span><b>--</b>min</span><span><b>--</b>sec</span></div><div class="cta"><a class="btn gold" href="season-burst.html">Meet the heroes</a></div></div>
+</div>
+<div class="stabs" role="tablist" aria-label="Choose a game"><button type="button" role="tab" class="on" aria-selected="true">Last Light<i></i></button><button type="button" role="tab" aria-selected="false">Season Burst<i></i></button></div>
+</div>
+<div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><svg class="peaks" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V70l90-40 70 30 110-55 90 50 80-25 120 45 100-60 110 55 90-30 120 40 100-50 110 45 80-20 80 30v65z"/></svg></section>
 
-<div class="strip"><div class="wrap"><div><b>8</b><span>worlds</span></div><div><b>160</b><span>levels</span></div><div><b>8</b><span>giant guardians</span></div><div><b>2</b><span>endings</span></div><div><b>FREE</b><span>on Google Play</span></div></div></div>
+<div class="strip"><div class="wrap"><div><b>2</b><span>games</span></div><div><b>292</b><span>levels</span></div><div><b>5</b><span>heroes</span></div><div><b>8</b><span>giant guardians</span></div><div><b>12</b><span>season monsters</span></div></div></div>
 
 <section id="games"><div class="wrap">
-<div class="sec-head"><div class="eyebrow">Our games</div><h2>Play our worlds</h2><p>Every level is built by hand, from the first jump to the last guardian.</p></div>
+<div class="sec-head"><div class="eyebrow">Our games</div><h2>Play our worlds</h2><p>Every level is built by hand, from the first jump to the last boss.</p></div>
 <div class="games">
-<article class="card"><a href="last-light.html"><div class="pic" style="background-image:url(img/ll_bear.jpg)"></div></a><div class="body">
+<article class="card"><div class="picwrap"><a class="pic" href="last-light.html" aria-label="Last Light"><span class="bgi" style="background-image:url(img/g6.jpg)"></span></a><img class="cardpop cp-ll" src="img/hero_stand.png" alt="" width="729" height="512" loading="lazy"></div><div class="body">
 <span class="tag">Out now · Android</span><h3>Last Light</h3>
 <p>The last flame is fading. Run, jump, fly with your cloak and swing your sword through 8 worlds and 160 levels, face 8 giant guardians and carry the light home.</p>
 <div class="row"><a class="btn" href="last-light.html">Learn more</a><a class="badge" href="https://play.google.com/store/apps/details?id=com.thetriozone.lastlight" target="_blank" rel="noopener"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="186" height="72"></a></div></div></article>
-<article class="card"><div class="soonpic"><i class="o1"></i><i class="o2"></i><i class="o3"></i><i class="o4"></i><b>SEASON BURST</b><div class="cd" data-to="2027-01-15T00:00:00+02:00"><span><b>--</b>days</span><span><b>--</b>hours</span><span><b>--</b>min</span><span><b>--</b>sec</span></div><small>15 JANUARY 2027</small></div><div class="body">
-<span class="tag soon">Coming soon</span><h3>Season Burst</h3>
-<p>Our next game: a colourful puzzle adventure with four heroes. Follow us so you don't miss the launch.</p>
+<article class="card"><div class="picwrap"><a class="pic" href="season-burst.html" aria-label="Season Burst"><span class="bgi" style="background-image:url(img/sb/cover.jpg)"></span></a><div class="cdover"><div class="cd" data-to="2027-02-20T16:00:00Z" role="timer" aria-label="Time until Season Burst comes out"><span><b>--</b>days</span><span><b>--</b>hours</span><span><b>--</b>min</span><span><b>--</b>sec</span></div></div><img class="cardpop cp-sb" src="img/sb/jump.webp" alt="" width="341" height="820" loading="lazy"></div><div class="body">
+<span class="tag soon">Coming 20 February 2027</span><h3>Season Burst</h3>
+<p>Our next game: a colourful puzzle adventure through spring, summer, autumn and winter, with four heroes and 132 levels.</p>
 <div class="row"><a class="btn gold" href="season-burst.html">Meet the heroes</a><a class="btn" href="https://www.youtube.com/@TheTrioZone-q8t" target="_blank" rel="noopener">Follow on YouTube</a></div></div></article>
 </div></div></section>
 
 <section class="guards" id="guardians"><div class="wrap">
 <div class="sec-head"><div class="eyebrow">Last Light</div><h2>Meet the guardians</h2><p>Every world has a giant guardian. Here are the ones you will meet on the way.</p></div>
-<div class="gcar"><button class="gnav prev" aria-label="Previous">‹</button><div class="gslides"><div class="gs on" style="--gc:#ffcb47"><div class="gtext"><span class="gworld">The last flame</span><h3>The Hero</h3><p>A small wanderer in a hooded cloak, carrying the last flame home. Run, jump, glide with the cloak and swing the sword. Dress up in outfits from the shop.</p></div><div class="gpic cut"><img src="img/hero_stand.png" alt="The Hero" loading="lazy"></div></div><div class="gs" style="--gc:#ff7a59"><div class="gtext"><span class="gworld">World 1 · Forgotten Crossing</span><h3>The Iron Beetle</h3><p>A giant beetle in iron armour guards the old crossing. Its horn can break walls, so watch your step.</p></div><div class="gpic"><img src="img/g1.jpg" alt="The Iron Beetle" loading="lazy"></div></div><div class="gs" style="--gc:#7be36a"><div class="gtext"><span class="gworld">World 2 · Verdant Depths</span><h3>The Mosswing</h3><p>A glowing moth as big as the forest. When it opens its wings, the whole jungle lights up green.</p></div><div class="gpic"><img src="img/g2.jpg" alt="The Mosswing" loading="lazy"></div></div><div class="gs" style="--gc:#b48cff"><div class="gtext"><span class="gworld">World 3 · Shadow Keep</span><h3>The Mirror</h3><p>Deep in the castle, the Mirror waits for anyone brave enough to look into it.</p></div><div class="gpic"><img src="img/g3.jpg" alt="The Mirror" loading="lazy"></div></div><div class="gs" style="--gc:#5aa9ff"><div class="gtext"><span class="gworld">World 4 · Cloud Kingdom</span><h3>The Thunderbird</h3><p>Ruler of the sky above the clouds. Where it flies, the storm follows.</p></div><div class="gpic"><img src="img/g4.jpg" alt="The Thunderbird" loading="lazy"></div></div><div class="gs" style="--gc:#3ee6c1"><div class="gtext"><span class="gworld">World 5 · Coral Deep</span><h3>The Kraken</h3><p>The giant of the deep sea. Its arms reach out from the dark water.</p></div><div class="gpic"><img src="img/g5.jpg" alt="The Kraken" loading="lazy"></div></div><div class="gs" style="--gc:#a8e4ff"><div class="gtext"><span class="gworld">World 6 · Frozen Peaks</span><h3>The Frost Bear</h3><p>A huge white bear with ram horns. Every step it takes shakes the ice.</p></div><div class="gpic"><img src="img/g6.jpg" alt="The Frost Bear" loading="lazy"></div></div><div class="gs" style="--gc:#ff9a3c"><div class="gtext"><span class="gworld">World 7 · Ember Mountain</span><h3>The Magma Dragon</h3><p>It lives inside the burning mountain. When it breathes fire, run!</p></div><div class="gpic"><img src="img/g7.jpg" alt="The Magma Dragon" loading="lazy"></div></div></div><button class="gnav next" aria-label="Next">›</button></div>
-<div class="gthumbs"><button class="gt on" aria-label="The Hero"><img src="img/hero_stand.png" alt="" loading="lazy"></button><button class="gt" aria-label="The Iron Beetle"><img src="img/g1.jpg" alt="" loading="lazy"></button><button class="gt" aria-label="The Mosswing"><img src="img/g2.jpg" alt="" loading="lazy"></button><button class="gt" aria-label="The Mirror"><img src="img/g3.jpg" alt="" loading="lazy"></button><button class="gt" aria-label="The Thunderbird"><img src="img/g4.jpg" alt="" loading="lazy"></button><button class="gt" aria-label="The Kraken"><img src="img/g5.jpg" alt="" loading="lazy"></button><button class="gt" aria-label="The Frost Bear"><img src="img/g6.jpg" alt="" loading="lazy"></button><button class="gt" aria-label="The Magma Dragon"><img src="img/g7.jpg" alt="" loading="lazy"></button></div>
+<div class="gcar"><button class="gnav prev" type="button" aria-label="Previous">&lsaquo;</button><div class="gslides"><div class="gs on" style="--gc:#ffcb47"><div class="gtext"><span class="gworld">The last flame</span><h3>The Hero</h3><p>A small wanderer in a hooded cloak, carrying the last flame home. Run, jump, glide with the cloak and swing the sword. Dress up in outfits from the shop.</p></div><div class="gpic cut"><img src="img/hero_stand.png" alt="The Hero" loading="lazy"></div></div><div class="gs" style="--gc:#ff7a59"><div class="gtext"><span class="gworld">World 1 · Forgotten Crossing</span><h3>The Iron Beetle</h3><p>A giant beetle in iron armour guards the old crossing. Its horn can break walls, so watch your step.</p></div><div class="gpic"><img src="img/g1.jpg" alt="The Iron Beetle" loading="lazy"></div></div><div class="gs" style="--gc:#7be36a"><div class="gtext"><span class="gworld">World 2 · Verdant Depths</span><h3>The Mosswing</h3><p>A glowing moth as big as the forest. When it opens its wings, the whole jungle lights up green.</p></div><div class="gpic"><img src="img/g2.jpg" alt="The Mosswing" loading="lazy"></div></div><div class="gs" style="--gc:#b48cff"><div class="gtext"><span class="gworld">World 3 · Shadow Keep</span><h3>The Mirror</h3><p>Deep in the castle, the Mirror waits for anyone brave enough to look into it.</p></div><div class="gpic"><img src="img/g3.jpg" alt="The Mirror" loading="lazy"></div></div><div class="gs" style="--gc:#5aa9ff"><div class="gtext"><span class="gworld">World 4 · Cloud Kingdom</span><h3>The Thunderbird</h3><p>Ruler of the sky above the clouds. Where it flies, the storm follows.</p></div><div class="gpic"><img src="img/g4.jpg" alt="The Thunderbird" loading="lazy"></div></div><div class="gs" style="--gc:#3ee6c1"><div class="gtext"><span class="gworld">World 5 · Coral Deep</span><h3>The Kraken</h3><p>The giant of the deep sea. Its arms reach out from the dark water.</p></div><div class="gpic"><img src="img/g5.jpg" alt="The Kraken" loading="lazy"></div></div><div class="gs" style="--gc:#a8e4ff"><div class="gtext"><span class="gworld">World 6 · Frozen Peaks</span><h3>The Frost Bear</h3><p>A huge white bear with ram horns. Every step it takes shakes the ice.</p></div><div class="gpic"><img src="img/g6.jpg" alt="The Frost Bear" loading="lazy"></div></div><div class="gs" style="--gc:#ff9a3c"><div class="gtext"><span class="gworld">World 7 · Ember Mountain</span><h3>The Magma Dragon</h3><p>It lives inside the burning mountain. When it breathes fire, run!</p></div><div class="gpic"><img src="img/g7.jpg" alt="The Magma Dragon" loading="lazy"></div></div></div><button class="gnav next" type="button" aria-label="Next">&rsaquo;</button></div>
+<div class="gthumbs"><button class="gt on" type="button" aria-label="The Hero"><img src="img/hero_stand.png" alt="" loading="lazy"></button><button class="gt" type="button" aria-label="The Iron Beetle"><img src="img/g1.jpg" alt="" loading="lazy"></button><button class="gt" type="button" aria-label="The Mosswing"><img src="img/g2.jpg" alt="" loading="lazy"></button><button class="gt" type="button" aria-label="The Mirror"><img src="img/g3.jpg" alt="" loading="lazy"></button><button class="gt" type="button" aria-label="The Thunderbird"><img src="img/g4.jpg" alt="" loading="lazy"></button><button class="gt" type="button" aria-label="The Kraken"><img src="img/g5.jpg" alt="" loading="lazy"></button><button class="gt" type="button" aria-label="The Frost Bear"><img src="img/g6.jpg" alt="" loading="lazy"></button><button class="gt" type="button" aria-label="The Magma Dragon"><img src="img/g7.jpg" alt="" loading="lazy"></button></div>
 </div></section>
 
 <section class="alt"><div class="wrap">
 <div class="sec-head"><div class="eyebrow">Watch</div><h2>Last Light trailer</h2></div>
-<button class="video lite" data-id="05y4wWiwCok" aria-label="Play the LAST LIGHT trailer"><img src="img/trailer_poster.jpg" alt="LAST LIGHT trailer" loading="lazy" width="1778" height="1000"><span class="play"></span></button>
+<button class="video lite" type="button" data-id="05y4wWiwCok" aria-label="Play the LAST LIGHT trailer"><img src="img/trailer_poster.jpg" alt="LAST LIGHT trailer" loading="lazy" width="1778" height="1000"><span class="play"></span></button>
 </div></section>
 
 <section class="love" id="players"><div class="wrap">
 <div class="sec-head"><div class="eyebrow">Players &amp; creators</div><h2>What people say</h2><p>Real reviews from Google Play, and videos made by YouTube creators.</p></div>
-<div class="rating"><b>5.0</b><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><small>on Google Play</small></div>
+<div class="rating"><b>5.0</b><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><small>on Google Play</small></div>
 <div class="reviews">
-<figure class="rev"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>&ldquo;Amazing game I loved it.&rdquo;</blockquote><figcaption>Amos D. &middot; Google Play</figcaption></figure>
-<figure class="rev"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>&ldquo;Good for an independent game.&rdquo;</blockquote><figcaption>Nobel A. &middot; Google Play</figcaption></figure>
-<figure class="rev"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>&ldquo;&#128077;&rdquo;</blockquote><figcaption>Abraham C. &middot; Google Play</figcaption></figure>
+<figure class="rev"><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>&ldquo;Amazing game I loved it.&rdquo;</blockquote><figcaption>Amos D. &middot; Google Play</figcaption></figure>
+<figure class="rev"><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>&ldquo;Good for an independent game.&rdquo;</blockquote><figcaption>Nobel A. &middot; Google Play</figcaption></figure>
+<figure class="rev"><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>&ldquo;&#128077;&rdquo;</blockquote><figcaption>Abraham C. &middot; Google Play</figcaption></figure>
 </div>
 <h3 class="seen">As seen on YouTube</h3>
 <div class="creators">
-<figure><button class="video lite" data-id="PWCE4xJuu_U" aria-label="Play the Alpha Gen Gaming video"><img src="https://i.ytimg.com/vi/PWCE4xJuu_U/hqdefault.jpg" alt="Alpha Gen Gaming plays LAST LIGHT" loading="lazy" width="480" height="360"><span class="play"></span></button><figcaption>Alpha Gen Gaming</figcaption></figure>
-<figure><button class="video lite" data-id="EUELaeWfO-A" aria-label="Play the GAME VIEW video"><img src="https://i.ytimg.com/vi/EUELaeWfO-A/hqdefault.jpg" alt="GAME VIEW plays LAST LIGHT" loading="lazy" width="480" height="360"><span class="play"></span></button><figcaption>GAME VIEW</figcaption></figure>
+<figure><button class="video lite" type="button" data-id="PWCE4xJuu_U" aria-label="Play the Alpha Gen Gaming video"><img src="https://i.ytimg.com/vi/PWCE4xJuu_U/hqdefault.jpg" alt="Alpha Gen Gaming plays LAST LIGHT" loading="lazy" width="480" height="360"><span class="play"></span></button><figcaption>Alpha Gen Gaming</figcaption></figure>
+<figure><button class="video lite" type="button" data-id="EUELaeWfO-A" aria-label="Play the GAME VIEW video"><img src="https://i.ytimg.com/vi/EUELaeWfO-A/hqdefault.jpg" alt="GAME VIEW plays LAST LIGHT" loading="lazy" width="480" height="360"><span class="play"></span></button><figcaption>GAME VIEW</figcaption></figure>
 </div>
 <p class="center"><a class="btn" href="press.html">Are you a creator? Get the press kit</a></p>
 </div></section>
@@ -79,29 +94,37 @@
 <section class="news" id="news"><div class="wrap">
 <div class="sec-head"><div class="eyebrow">Latest news</div><h2>What's new at the studio</h2></div>
 <div class="newsgrid">
-<article class="ncard"><div class="npic" style="background-image:url(img/news_21lang.jpg)"></div><div class="nbody"><time>December 2026</time><h3>Update 2.1: 21 languages</h3><p>Last Light now speaks 21 languages, with 22 achievements on Google Play Games, bug fixes and smoother play. Update now on Google Play.</p></div></article>
-<article class="ncard"><div class="npic soonpic"><i class="o1"></i><i class="o2"></i><i class="o3"></i><i class="o4"></i><b>SEASON BURST</b></div><div class="nbody"><time>December 2026</time><h3>Season Burst is coming</h3><p>Our next game, a colourful puzzle adventure with four heroes, comes out on 15 January 2027. The countdown is on!</p></div></article>
-<article class="ncard"><div class="npic" style="background-image:url(img/ll_fly.jpg)"></div><div class="nbody"><time>December 2026</time><h3>Creators are playing Last Light</h3><p>YouTube channels have started sharing Last Light gameplay. <a href="https://www.youtube.com/watch?v=PWCE4xJuu_U" target="_blank" rel="noopener">Watch Alpha Gen Gaming play it</a>.</p></div></article>
-<article class="ncard"><div class="npic" style="background-image:url(img/hero_home.jpg)"></div><div class="nbody"><time>December 2026</time><h3>Our new home</h3><p>The Trio Zone website is live. Find our games, trailers and a press kit, all in one place.</p></div></article>
+<article class="ncard"><div class="npic" style="background-image:url(img/news_21lang.jpg)"></div><div class="nbody"><time datetime="2026-12">December 2026</time><h3>Update 2.1: 21 languages</h3><p>Last Light now speaks 21 languages, with 22 achievements on Google Play Games, bug fixes and smoother play. Update now on Google Play.</p></div></article>
+<article class="ncard"><div class="npic" style="background-image:url(img/sb/cover.jpg)"></div><div class="nbody"><time datetime="2026-12">December 2026</time><h3>Season Burst is coming</h3><p>Our next game, a colourful puzzle adventure with four heroes, comes out on 20 February 2027. <a href="season-burst.html">Meet the heroes</a>.</p></div></article>
+<article class="ncard"><div class="npic" style="background-image:url(img/ll_fly.jpg)"></div><div class="nbody"><time datetime="2026-12">December 2026</time><h3>Creators are playing Last Light</h3><p>YouTube channels have started sharing Last Light gameplay. <a href="https://www.youtube.com/watch?v=PWCE4xJuu_U" target="_blank" rel="noopener">Watch Alpha Gen Gaming play it</a>.</p></div></article>
+<article class="ncard"><div class="npic" style="background-image:url(img/hero_home.jpg)"></div><div class="nbody"><time datetime="2026-12">December 2026</time><h3>Our new home</h3><p>The Trio Zone website is live. Find our games, trailers and a press kit, all in one place.</p></div></article>
 </div></div></section>
 
-<section id="about"><div class="wrap about">
-<div><div class="eyebrow">About us</div><h2>A small studio with big worlds</h2>
-<p>The Trio Zone is an independent game studio. We design, draw, animate and build every game ourselves, with our own music and sound.</p>
-<p>We care about games that feel good in your hands: tight controls, bosses you remember, and a world that changes every few levels.</p>
-<p>Want to follow what we make next? Find us here:</p>
+<section id="about"><div class="wrap story">
+<div><div class="eyebrow">Our story</div><h2>A small studio with big worlds</h2>
+<p>The Trio Zone is an independent game studio. Every game is designed, drawn, animated and built by hand, with original music and sound.</p>
+<blockquote class="quote"><p>&ldquo;I made these games alone.&rdquo;</p><cite>The Trio Zone</cite></blockquote>
+<p>Want to follow what comes next? Find us here:</p>
 <div class="social">
-<a class="btn" href="https://www.youtube.com/@TheTrioZone-q8t" target="_blank" rel="noopener">▶ YouTube</a>
-<a class="btn" href="https://www.tiktok.com/@thetriozoneentertainment" target="_blank" rel="noopener">♪ TikTok</a>
+<a class="btn" href="https://www.youtube.com/@TheTrioZone-q8t" target="_blank" rel="noopener">&#9654; YouTube</a>
+<a class="btn" href="https://www.tiktok.com/@thetriozoneentertainment" target="_blank" rel="noopener">&#9834; TikTok</a>
 <a class="btn" href="https://www.facebook.com/profile.php?id=61594397597959" target="_blank" rel="noopener">f Facebook</a></div></div>
-<img src="img/ll_worlds.jpg" alt="The eight worlds of LAST LIGHT" loading="lazy" width="1920" height="1080">
+<ol class="tl">
+<li><time>The start</time><h3>A love of games</h3><p>It all started with a love of games and a lot of ideas.</p></li>
+<li><time>Last Light</time><h3>The first big adventure</h3><p>8 worlds, 160 levels and 8 giant guardians, every level made by hand.</p></li>
+<li><time datetime="2026-12">December 2026</time><h3>Out on Google Play</h3><p>Last Light comes out on Android, free to play.</p></li>
+<li><time datetime="2026-12">December 2026</time><h3>21 languages</h3><p>Update 2.1 brings 21 languages and 22 achievements.</p></li>
+<li><time datetime="2027-02-20">20 February 2027</time><h3>Season Burst</h3><p>A colourful puzzle adventure with four heroes and 132 levels.</p></li>
+<li class="next"><time>Next</time><h3>More worlds</h3><p>New adventures are on the way. Follow us to see them first.</p></li>
+</ol>
 </div></section>
 
 </main>
 <footer><div class="wrap">
 <div><div class="brand">THE TRIO <span>ZONE</span></div><div class="small">Independent games.</div><div class="small">© 2026 The Trio Zone. Google Play and the Google Play logo are trademarks of Google LLC.</div></div>
-<nav><a href="last-light.html">Last Light</a><a href="press.html">Press kit</a><a href="https://docs.google.com/document/d/e/2PACX-1vT970GWOMSracrDlqm1HSpEVVyNTILhAq--QYi29xm_SRbh8CKojL_bN9xOAhYuGADEgG1StlEc07_L/pub" target="_blank" rel="noopener">Privacy policy</a><a href="https://www.youtube.com/@TheTrioZone-q8t" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@thetriozoneentertainment" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/profile.php?id=61594397597959" target="_blank" rel="noopener">Facebook</a></nav>
+<nav aria-label="Footer"><a href="last-light.html">Last Light</a><a href="season-burst.html">Season Burst</a><a href="press.html">Press kit</a><a href="https://docs.google.com/document/d/e/2PACX-1vT970GWOMSracrDlqm1HSpEVVyNTILhAq--QYi29xm_SRbh8CKojL_bN9xOAhYuGADEgG1StlEc07_L/pub" target="_blank" rel="noopener">Privacy policy</a><a href="https://www.youtube.com/@TheTrioZone-q8t" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@thetriozoneentertainment" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/profile.php?id=61594397597959" target="_blank" rel="noopener">Facebook</a></nav>
 </div></footer>
-<script src="site.js?v=11" defer></script>
+<button class="music" type="button" data-src="audio/ll_theme.mp3" aria-pressed="false" aria-label="Play music"><span class="mi" aria-hidden="true">&#9835;</span><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="ml">Music</span></button>
+<script src="site.js?v=20" defer></script>
 </body>
 </html>
