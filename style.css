@@ -464,3 +464,26 @@ background:linear-gradient(180deg,#fff6fa 0%,#f4f0ff 34%,#edf6ff 66%,#fff7ec 100
 @media (prefers-reduced-motion:reduce){
 *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 #intro,.embers,.petals{display:none}.js .rv,.js .endpop{opacity:1;transform:none}}
+/* ---- Season Burst: soft twilight (easy on the eyes, 20.12) ---- */
+.t-sb{--bg:#1c1830;--bg2:#221d3a;--card:#2a2446;--line:rgba(255,255,255,.08);--text:#e9e4f6;--muted:#b3abcc;--head:#fbf7ff;--grad:linear-gradient(90deg,#e86fa3,#e8945c 55%,#e6b45a);--glow:rgba(232,111,163,.10);--navbg:rgba(28,24,48,.82);background:var(--bg);color:var(--text)}
+.t-sb a{color:#f0a0c4}.t-sb a:hover{color:#ffc4dc}
+.t-sb .nav ul a{color:#b3abcc}.t-sb .nav ul a:hover,.t-sb .nav ul a.on,.t-sb .brand{color:#fbf7ff}
+.t-sb .nav.solid{box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.t-sb .btn{color:#fbf7ff;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);box-shadow:none}
+.t-sb .btn:hover{color:#fff;border-color:rgba(240,160,196,.5)}
+.t-sb .btn.gold,.t-sb .btn.gold:hover{background:var(--grad);color:#1c1830;border:0;box-shadow:0 8px 22px rgba(232,111,163,.22)}
+.t-sb .alt{background:linear-gradient(135deg,#241d3c,#211c38 50%,#1e1f3a);border-color:rgba(255,255,255,.05)}
+.t-sb .sbhero{background:var(--card);border-color:color-mix(in srgb,var(--c) 30%,transparent);box-shadow:0 16px 36px rgba(0,0,0,.28)}
+.t-sb .sbhero:hover{box-shadow:0 22px 50px color-mix(in srgb,var(--c) 22%,transparent)}
+.t-sb .sbbody p,.t-sb .phones figcaption,.t-sb .sbend p{color:#b3abcc}
+.t-sb .phones figcaption b,.t-sb .sbend .cd b{color:#fbf7ff}
+.t-sb .sbend .cd span{background:var(--card);border-color:rgba(255,255,255,.08);color:#b3abcc;box-shadow:none}
+.t-sb :focus-visible{outline-color:#f0a0c4}
+.t-sb h1,.t-sb h2,.t-sb h3{color:var(--head)}
+.donate{display:inline-flex;align-items:center;gap:8px}
+dialog.lk{background:#221d3a;color:#e9e4f6}
+dialog.lk .lk-stage{background:radial-gradient(60% 55% at 50% 42%,color-mix(in srgb,var(--c) 32%,#2a2446),#1c1830 78%)}
+dialog.lk .lk-row button{background:#2a2446;border-color:rgba(255,255,255,.1);color:#e9e4f6}
+dialog.lk .lk-row button.on{background:color-mix(in srgb,var(--c) 18%,#2a2446)}
+dialog.lk .lk-side p,dialog.lk .lk-side small{color:#b3abcc}
+dialog.lk .lk-x,dialog.lk .lk-nav button{color:#e9e4f6;background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14)}
