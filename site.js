@@ -9,3 +9,4 @@ const go=n=>{i=(n+sl.length)%sl.length;sl.forEach((x,k)=>x.classList.toggle('on'
 const auto=()=>{clearInterval(t);t=setInterval(()=>go(i+1),6000)};
 g.querySelector('.prev').onclick=()=>{go(i-1);auto()};g.querySelector('.next').onclick=()=>{go(i+1);auto()};
 th.forEach((b,k)=>b.onclick=()=>{go(k);auto()});auto();});
+document.querySelectorAll('.gslides').forEach(s=>{let x0=null;s.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});s.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40){s.closest('.guards').querySelector(dx<0?'.next':'.prev').click()}},{passive:true})});
