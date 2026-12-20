@@ -179,7 +179,7 @@ img{max-width:100%;height:auto}
 .cd span b{font-family:Cinzel,serif;font-size:26px;line-height:1.1;letter-spacing:0}
 .soonpic .out{font-size:22px;color:#ffcb47}
 .news{background:linear-gradient(180deg,#0f1226,#151a36)}
-.newsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.newsgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .ncard{background:#181d3a;border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;transition:transform .35s,box-shadow .35s}.ncard:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,.45)}
 .npic{aspect-ratio:16/9;background-size:cover;background-position:center}
 .nbody{padding:20px 22px 24px}.nbody time{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#3ee6c1;font-weight:700}
