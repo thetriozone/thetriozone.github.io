@@ -18,6 +18,15 @@ const afterIntro = f => setTimeout(f, showIntro ? 1150 : 120);
 /* ---- navigation bar ---- */
 const nav = $('.nav');
 const onScrollNav = () => nav && nav.classList.toggle('solid', scrollY > 40);
+/* ---- phone and tablet menu ---- */
+const menub = $('.menub');
+if (menub && nav) {
+  const shut = () => { nav.classList.remove('open'); menub.setAttribute('aria-expanded', 'false'); };
+  menub.addEventListener('click', () => { const o = nav.classList.toggle('open'); menub.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+  nav.querySelectorAll('ul a').forEach(a => a.addEventListener('click', shut));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
+  document.addEventListener('click', e => { if (!nav.contains(e.target)) shut(); });
+}
 addEventListener('scroll', onScrollNav, { passive: true }); onScrollNav();
 
 /* ---- videos load only when asked (YouTube) ---- */
