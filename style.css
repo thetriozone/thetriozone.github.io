@@ -515,3 +515,168 @@ dd ul li a{display:inline-block;padding:7px 0}
 dd a{display:inline-block;padding:8px 0}
 .wt small{font-size:11.5px}.wp-guard small{font-size:12px}.cd span{font-size:11.5px}
 .t-sb .menub i{background:#fbf7ff}
+
+/* ================= Behind the Wall: night, lantern and a teal eye (21.12) ================= */
+.t-bw{--bg:#08081c;--bg2:#0d0d2a;--card:#14143a;--line:rgba(150,160,255,.14);--text:#e9e6f5;--muted:#b0aed0;--head:#fff3dc;--grad:linear-gradient(90deg,#ffd27a,#f0a144);--glow:rgba(255,200,110,.12);--navbg:rgba(8,8,28,.76);--eye:#43e6df;
+background:radial-gradient(900px 600px at 85% 45%,rgba(67,230,223,.06),transparent 60%),radial-gradient(900px 700px at 10% 75%,rgba(255,190,100,.06),transparent 60%),var(--bg);background-attachment:fixed}
+.t-bw h1,.t-bw h2,.t-bw h3{font-family:"Jersey 15","Segoe UI",sans-serif;letter-spacing:.01em;font-weight:400;line-height:1}
+.t-bw .sec-head h2{font-size:clamp(42px,5.4vw,70px);margin-top:0}
+.t-bw .btn.gold,.t-bw .btn.gold:hover{color:#2a1703;box-shadow:0 10px 30px rgba(255,190,90,.25)}
+.t-bw .tag.soon{background:rgba(67,230,223,.13);color:#9ff4ef}
+.t-bw .alt{background:linear-gradient(180deg,#0c0c28,#101033);border-color:rgba(150,160,255,.1)}
+.t-bw :focus-visible{outline-color:var(--eye)}
+/* header: the giant looks at you */
+.bwhero{min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);align-items:flex-start;overflow:hidden}
+.gbox{position:absolute;bottom:0;left:50%;transform:translateX(-50%);aspect-ratio:16/9;min-width:100%;min-height:100%}
+.gbox img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.eye,.aura{position:absolute;left:69.4%;top:22.8%;border-radius:50%;pointer-events:none}
+.aura{width:46%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(40,210,205,.34),rgba(30,170,170,.12) 38%,transparent 68%);animation:breathe2 7s ease-in-out infinite}
+.eye{width:15%;aspect-ratio:1;margin:-7.5% 0 0 -7.5%;transform:translate(var(--ex,0),var(--ey,0));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.eye b{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#c8fffb 0 5%,#43e6df 16%,rgba(41,196,192,.75) 34%,rgba(24,140,140,.28) 54%,transparent 70%);animation:blink 9s ease-in-out infinite}
+@keyframes breathe2{50%{opacity:.65}}
+@keyframes blink{0%,93%,100%{transform:none}96%{transform:scaleY(.05)}}
+.bwhero .hbg::after{background:linear-gradient(90deg,rgba(8,8,28,.72),rgba(8,8,28,.3) 40%,transparent 62%)}
+.bwhero .wrap{padding-top:clamp(26px,6vh,72px);padding-bottom:40px}
+.bwhero h1{margin:16px 0 14px;background:none;filter:none;font-size:inherit}
+.bwlogo{width:min(440px,78vw,52vh);height:auto;image-rendering:pixelated;filter:drop-shadow(0 8px 30px rgba(0,0,0,.6))}
+.bwhero .lead{max-width:440px}
+.bwhero .cta{margin-top:22px}
+.bwhero .embers i{background:radial-gradient(#fff3b8,#e9d25e 60%,transparent 70%);box-shadow:0 0 12px rgba(240,220,110,.6)}
+/* the top of the Wall */
+.battle{position:relative;z-index:3;height:34px;margin-top:-34px;background:repeating-linear-gradient(90deg,#1d1f52 0 46px,transparent 46px 84px) 0 0/100% 20px no-repeat,linear-gradient(#1d1f52,#1d1f52) 0 20px/100% 14px no-repeat}
+.battle::after{content:"";position:absolute;left:0;right:0;top:34px;height:96px;background:linear-gradient(180deg,rgba(8,8,28,0),var(--bg)),repeating-linear-gradient(0deg,transparent 0 21px,#12143a 21px 24px),repeating-linear-gradient(90deg,transparent 0 93px,#12143a 93px 96px),#1d1f52;pointer-events:none}
+.bwstory{padding:170px 0 110px;text-align:center}
+.bwstory .big{font:400 clamp(42px,6.2vw,80px)/1 "Jersey 15","Segoe UI",sans-serif;color:var(--head);max-width:16em;margin:0 auto 22px;text-wrap:balance}
+.bwstory p{max-width:660px;margin:0 auto;font-size:18.5px;color:#cbc8e4}
+/* three giants */
+.giants{display:flex;gap:6px;padding:0;height:min(74vh,660px)}
+.gi{position:relative;flex:1 1 0;min-width:0;background-size:cover;transition:flex-grow .8s cubic-bezier(.2,.7,.2,1)}
+.gi::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,8,28,.92),rgba(8,8,28,.1) 46%,rgba(8,8,28,0))}
+.gi p{position:absolute;z-index:1;left:28px;right:20px;bottom:26px;font:400 clamp(32px,3.4vw,52px)/1 "Jersey 15","Segoe UI",sans-serif;color:#fff3dc}
+@media (hover:hover){.gi:hover{flex-grow:1.7}}
+/* chapters */
+.t-bw .wx-tabs{grid-template-columns:repeat(5,1fr)}
+.t-bw .wt{min-height:104px;background:linear-gradient(0deg,rgba(8,8,28,.9),rgba(8,8,28,.12) 75%),var(--p,none) center/cover #14143a}
+.t-bw .wt b{font:400 23px/1 "Jersey 15","Segoe UI",sans-serif}
+.t-bw .wt small{color:#ffd27a;letter-spacing:.04em;font-size:14px}
+.t-bw .wt.on{border-color:#ffd27a;box-shadow:0 0 0 2px rgba(255,210,122,.3),0 16px 30px rgba(0,0,0,.4)}
+.t-bw .wt.secret b{font-size:30px;color:#ffd27a}
+.dark{position:absolute;inset:0;background:#05050f}
+.dark i{position:absolute;left:50%;top:56%;width:14px;height:20px;margin:-10px 0 0 -7px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 68%,#fff4cc,#ffb347 55%,rgba(255,122,89,0) 76%);box-shadow:0 0 70px 46px rgba(255,179,71,.2)}
+.t-bw .wp-pic img{image-rendering:auto}
+.indemo a{font-weight:700}
+/* clips */
+.clips{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.clip video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#05050f}
+.clip figcaption{margin-top:14px;color:var(--muted)}
+.clip figcaption b{display:block;font:400 34px/1.1 "Jersey 15","Segoe UI",sans-serif;color:var(--head)}
+.bwend h2{font-size:clamp(42px,5.4vw,70px);color:var(--head);margin-bottom:14px}
+.bwend p{max-width:600px;margin:0 auto;color:#cbc8e4;font-size:17.5px}
+.bwend .cta{justify-content:center;margin-bottom:26px}
+/* home page */
+.cardwide{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;align-items:stretch}
+.cardwide .pic{height:100%;aspect-ratio:auto;min-height:320px;border-radius:var(--r) 0 0 var(--r)}
+.cardwide .bgi{background-position:60% 50%}
+.cardwide .body{align-self:center}
+.nlogo.bwn{height:104px;image-rendering:pixelated}
+.nav ul{gap:24px}
+@media (max-width:1080px) and (min-width:901px){.nav ul{gap:16px}.nav ul a{font-size:12px;letter-spacing:.05em}}
+@media (max-width:900px){.nav ul{gap:0}
+.cardwide{grid-template-columns:1fr}.cardwide .pic{aspect-ratio:16/9;min-height:0;border-radius:var(--r) var(--r) 0 0}
+.t-bw .wx-tabs{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding:6px 24px 12px;margin:0 -24px}.t-bw .wt{flex:0 0 148px;scroll-snap-align:center}
+.clips{grid-template-columns:1fr;max-width:560px;margin:0 auto}}
+@media (max-width:800px),(max-width:1100px) and (orientation:portrait){
+.bwhero{min-height:0;display:block}
+.bwhero .hbg{position:relative;height:96vw;max-height:none}
+.gbox{left:auto;right:0;transform:translateX(20%);min-width:0;min-height:0;height:100%}
+.bwhero .hbg::after{background:linear-gradient(0deg,var(--bg),rgba(8,8,28,0) 26%)}
+.bwhero .wrap{padding-top:0;margin-top:-22px;padding-bottom:84px;text-align:center}
+.bwlogo{width:min(440px,78vw);margin:0 auto}.bwhero .lead{margin:0 auto}.bwhero .cta{justify-content:center}
+}
+@media (max-width:800px){
+.giants{flex-direction:column;height:auto}.gi{flex:none;height:56vw;min-height:210px}.gi p{left:22px;bottom:16px}
+.bwstory{padding:140px 0 80px}}
+.t-bw .wp-info h3{font-size:clamp(36px,4vw,54px)}
+.battle.flat{height:0;margin:0;background:none}.battle.flat::after{top:0}
+@media (max-width:800px){.battle.flat{display:none}}
+
+/* ---- Behind the Wall, bigger (21.12): numbers on the Wall, a living stage, creatures, a lantern at the end ---- */
+.t-bw .eyebrow{font:400 24px/1 "Jersey 15","Segoe UI",sans-serif;letter-spacing:.06em;text-transform:none;background:none;color:var(--eye)}
+.t-bw .bwhero h1+.lead{font-size:clamp(18px,1.6vw,22px)}
+.wallband{position:relative;z-index:2;background:linear-gradient(180deg,rgba(8,8,28,.1),rgba(8,8,28,.72)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='96' shape-rendering='crispEdges'%3E%3Cpath fill='%23252a6b' d='M0 0h192v96H0z'/%3E%3Cpath fill='%2312143f' d='M0 44h192v4H0zM0 92h192v4H0zM92 0h4v44h-4zM0 48h4v44H0z'/%3E%3Cpath fill='%23353b88' d='M0 0h92v4H0zM96 0h96v4H96zM4 48h188v4H4z'/%3E%3C/svg%3E") 0 0/192px 96px}
+.wallband .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:14px;padding:26px 24px}
+.wallband .wrap>div{text-align:center;min-width:130px}
+.wallband b{display:block;font:400 clamp(46px,5vw,68px)/.95 "Jersey 15","Segoe UI",sans-serif;color:#ffd27a;text-shadow:0 4px 0 #12143f}
+.wallband span{font-size:15px;font-weight:600;color:#e4e2f6;text-shadow:0 2px 0 #12143f}
+.wallband+.bwstory{padding-top:110px}
+/* sprites */
+.sp{display:block;width:calc(var(--w)*var(--u,3px));height:calc(var(--h)*var(--u,3px));background-size:calc(var(--n)*100%) 100%;background-repeat:no-repeat;image-rendering:pixelated;animation:frames var(--t) steps(var(--n),jump-none) infinite;pointer-events:none}
+@keyframes frames{from{background-position:0 0}to{background-position:100% 0}}
+.sp[style*="--n:1;"]{animation:none}
+/* the stage */
+.stage-sec{padding-bottom:0}
+.stage{position:relative;height:min(82vh,760px);min-height:520px;overflow:hidden;--ui:122px;background:#0c0c28;border-block:6px solid #12143f;cursor:pointer;touch-action:pan-y;--py:.45}
+.dg{position:absolute;inset:0 0 var(--ui);container-type:size;overflow:hidden;visibility:hidden;opacity:0;transition:opacity .5s,visibility 0s .5s;--u:3px;--u:calc(100cqh/200)}
+.dg.on{visibility:visible;opacity:1;transition:opacity .5s}
+.dg:not(.on) *,.stage.off *{animation-play-state:paused!important}
+.dg i{position:absolute;display:block}
+.dg .sky{inset:0;background:center bottom/cover no-repeat;image-rendering:pixelated}
+.dg .deep{background:linear-gradient(180deg,#2f9fb0,#176a86 45%,#0c3a5c)}
+.ly{left:0;bottom:0;background-size:50% 100%;background-repeat:repeat-x;image-rendering:pixelated;animation:slide var(--t) linear infinite;will-change:transform}
+@keyframes slide{to{transform:translateX(-50%)}}
+.turf{left:0;right:0;bottom:0;height:17%;background:linear-gradient(180deg,#8fca5e 0 7%,#5c9440 7% 14%,#5b3a26 14%,#2e1c14)}
+.dg .ren{left:44%;filter:drop-shadow(0 0 22px rgba(255,205,120,.45))}
+.dg .a-run{bottom:16.4%}
+.dg .a-run.jump{animation:frames var(--t) steps(8,jump-none) infinite,jump .72s cubic-bezier(.3,.7,.6,1)}
+@keyframes jump{0%,100%{translate:0 0}48%{translate:0 -135%;animation-timing-function:cubic-bezier(.5,0,.8,.5)}}
+.dg .a-hound{left:14%;bottom:16.2%;animation:frames var(--t) steps(4,jump-none) infinite,creep 5s ease-in-out infinite}
+@keyframes creep{50%{translate:26% 0}}
+.dg .a-air{top:calc(8% + var(--py)*52%);transition:top .7s cubic-bezier(.2,.7,.2,1)}
+.kiteset{position:absolute;width:calc(28*var(--u));height:calc(78*var(--u));animation:sway 4s ease-in-out infinite;transform-origin:50% 0}
+.kiteset .sp:first-child{left:calc(-3*var(--u));top:0;transform:rotate(14deg)}.kiteset .sp:last-child{left:calc(1*var(--u));top:calc(28*var(--u))}
+.dg-kite .a-air{top:calc(2% + var(--py)*44%)}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+.dg .a-whale{top:22%;left:0;--u:calc(100cqh/130);opacity:.92;animation:pass 46s linear -12s infinite}
+@keyframes pass{from{transform:translateX(100cqw)}to{transform:translateX(-100%)}}
+.dg .a-angler{top:30%;--u:calc(100cqh/420);left:-2%;opacity:.7;animation:frames var(--t) steps(4,jump-none) infinite,creep 9s ease-in-out infinite}
+.dg .a-jelly{animation:frames var(--t) steps(8,jump-none) infinite,rise 7s ease-in-out infinite;--u:calc(100cqh/300)}
+.j1{left:70%;top:18%}.j2{left:84%;top:42%;animation-delay:-.4s,-3s!important}.j3{left:24%;top:8%;animation-delay:-.8s,-5s!important}
+@keyframes rise{50%{translate:0 -22%}}
+.st-ui{position:absolute;left:0;right:0;bottom:0;height:var(--ui);padding:0 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#0c0c28;border-top:6px solid #12143f;cursor:default}
+.st-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;pointer-events:auto}
+.st-tabs button{min-height:46px;padding:8px 22px 10px;border:2px solid rgba(255,210,122,.45);border-radius:10px;background:rgba(10,10,34,.72);color:#fff3dc;font:400 25px/1 "Jersey 15","Segoe UI",sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.st-tabs button:hover{background:rgba(60,56,120,.85)}
+.st-tabs button[aria-selected=true]{background:#ffd27a;border-color:#ffd27a;color:#2a1703}
+.st-tip{color:#efecff;font-size:16px;text-align:center;min-height:1.6em}
+/* creatures */
+.beasts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.beast{border-radius:18px;overflow:hidden;background:#10102e;border:2px solid color-mix(in srgb,var(--c) 34%,transparent);display:flex;flex-direction:column;transition:transform .35s,border-color .35s,box-shadow .35s}
+.beast:hover{transform:translateY(-6px);border-color:var(--c);box-shadow:0 20px 50px -18px var(--c)}
+.bpic{position:relative;height:270px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;--u:calc(var(--k)*1px)}
+.bbg{position:absolute;inset:-6%;background:center/cover;filter:blur(3px) brightness(.62) saturate(1.1);transition:transform .9s}
+.bpic::before{content:"";position:absolute;z-index:1;left:50%;top:52%;width:120%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 62%,transparent),transparent 60%)}
+.bpic::after{content:"";position:absolute;inset:auto 0 0;height:36px;background:linear-gradient(0deg,#10102e,transparent);z-index:1}
+.beast:hover .bbg{transform:scale(1.12)}
+.bpic .sp{position:relative;z-index:2;margin-bottom:26px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5))}
+.b-whale .sp,.b-queen .sp,.b-angler .sp{animation:frames var(--t) steps(var(--n),jump-none) infinite,float2 5s ease-in-out infinite!important;margin-bottom:46px}
+.b-whale .sp{margin-bottom:96px;animation:float2 5s ease-in-out infinite!important}.b-angler .sp{margin-bottom:64px}
+@keyframes float2{50%{translate:0 -14px}}
+.bbody{padding:8px 20px 22px}
+.bbody small{color:var(--c);font-weight:700;font-size:13.5px}
+.t-bw .bbody h3{font-size:36px;color:#fff3dc;margin:2px 0 6px}
+.bbody p{color:#c3c0de;font-size:15.5px;line-height:1.5}
+.clips+.gallery{margin-top:44px}
+.t-bw .gallery figcaption{font:400 23px/1 "Jersey 15","Segoe UI",sans-serif;letter-spacing:.02em;text-transform:none}
+/* the end: your lantern lights the field */
+.bwend{overflow:hidden;min-height:min(92vh,820px);display:flex;align-items:flex-start;padding:120px 0 300px;--lx:34%;--ly:78%}
+.bwend .wrap{position:relative;z-index:2;width:100%}
+.lamp,.lamp i{position:absolute;inset:0;background:url(img/bw/end.jpg) 34% 100%/cover no-repeat}
+.lamp{filter:none}.lamp::before{content:"";position:absolute;inset:0;background:rgba(6,6,22,.62)}
+.lamp i{-webkit-mask-image:radial-gradient(circle 420px at var(--lx) var(--ly),#000 20%,transparent);mask-image:radial-gradient(circle 420px at var(--lx) var(--ly),#000 20%,transparent)}
+.lamp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg),transparent 30%),radial-gradient(circle 420px at var(--lx) var(--ly),rgba(255,196,104,.2),transparent)}
+.bwend .btn{background-color:rgba(10,10,34,.6)}
+@media (max-width:1080px){.beasts{grid-template-columns:repeat(2,1fr)}.dg .a-run{left:54%}.dg .a-hound{left:6%}}
+@media (max-width:800px){.wallband{margin-top:0}.wallband .wrap>div{flex:1 1 40%;min-width:0}.bwhero .wrap{padding-bottom:44px}.wallband+.bwstory{padding-top:80px}.stage{height:68svh}.dg .ren{left:36%}.dg .a-run{left:56%}.dg .a-hound{left:-8%;animation-name:frames,creep2}}
+@keyframes creep2{50%{translate:10% 0}}
+@media (max-width:520px){.beasts{gap:12px}.bpic{height:200px;--u:calc(var(--k)*.68px)}.bbody{padding:6px 14px 16px}.t-bw .bbody h3{font-size:28px}.bbody p{font-size:14.5px}.stage{--ui:132px}.st-ui{padding:0 12px}.st-tabs{gap:7px;flex-wrap:nowrap}.st-tabs button{padding:8px 11px 10px;font-size:20px;white-space:nowrap}.st-tip{font-size:15px;line-height:1.35}.bwend{padding:80px 0 260px}}
+@media (prefers-reduced-motion:reduce){.sp,.ly,.kiteset,.dg i{animation:none!important}}

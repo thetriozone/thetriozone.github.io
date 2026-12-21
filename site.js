@@ -38,7 +38,7 @@ $$('.lite').forEach(b => b.addEventListener('click', () => {
 }));
 
 /* ---- soft reveal while scrolling ---- */
-const REVEAL = '.sec-head,.card,.gallery figure,.about>*,.strip .wrap>div,.video,.feat,.rev,.ncard,.sbhero,.phones figure,.s4,.tl li,.story>div:first-child,.wx,.creators figure,.facts,.final .wrap>*,.seen';
+const REVEAL = '.sec-head,.card,.gallery figure,.about>*,.strip .wrap>div,.video,.feat,.clip,.beast,.rev,.ncard,.sbhero,.phones figure,.s4,.tl li,.story>div:first-child,.wx,.creators figure,.facts,.final .wrap>*,.seen';
 const done = el => { el.classList.remove('rv', 'in'); el.style.removeProperty('--d'); };
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return;
@@ -89,6 +89,43 @@ $$('.bgvid').forEach(v => {
     if (e.isIntersecting) v.play().catch(() => {}); else v.pause();
   })).observe(v);
 });
+
+/* ---- Behind the Wall: small films play while they are seen, and the giant's eye follows you ---- */
+$$('.bgvid2').forEach(v => {
+  if (RM) { v.controls = true; return; }
+  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), { threshold: .3 }).observe(v);
+});
+const eye = $('.eye');
+if (eye && !RM) {
+  const look = (x, y) => {
+    const r = eye.parentElement.getBoundingClientRect(), dx = x - (r.left + r.width * .694), dy = y - (r.top + r.height * .228), d = Math.hypot(dx, dy) || 1, m = Math.min(1, d / (r.width * .4));
+    eye.style.setProperty('--ex', (dx / d * m * 30).toFixed(1) + '%'); eye.style.setProperty('--ey', (dy / d * m * 33).toFixed(1) + '%');
+  };
+  if (FINE) addEventListener('pointermove', e => { if (scrollY < innerHeight) look(e.clientX, e.clientY); }, { passive: true });
+  else {
+    addEventListener('touchstart', e => look(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
+    let n = 0; setInterval(() => { if (scrollY < innerHeight && !document.hidden) { const r = eye.parentElement.getBoundingClientRect(); n++; look(r.left + r.width * [.3, .3, .9, .5][n % 4], r.top + r.height * [.8, .8, .5, .9][n % 4]); } }, 2600);
+  }
+  const r0 = eye.parentElement.getBoundingClientRect(); look(r0.left + r0.width * .3, r0.top + r0.height * .8);      // first he looks at the boy
+}
+
+/* ---- Behind the Wall: the stage (run, glide, kite, dive) and the lantern at the end ---- */
+const stage = $('.stage');
+if (stage) {
+  const tabs = $$('.st-tabs button'), panes = $$('.dg'), ren = $('.a-run');
+  const pick = i => { tabs.forEach((t, k) => t.setAttribute('aria-selected', k === i)); panes.forEach((p, k) => p.classList.toggle('on', k === i)); $('.st-tip').textContent = panes[i].dataset.tip; };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', e => { e.stopPropagation(); pick(i); });
+    t.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { const n = (i + d + tabs.length) % tabs.length; tabs[n].focus(); pick(n); } });
+  });
+  const steer = e => { const r = stage.getBoundingClientRect(); stage.style.setProperty('--py', Math.max(0, Math.min(1, (e.clientY - r.top) / (r.height * .72))).toFixed(3)); };
+  stage.addEventListener('pointermove', steer, { passive: true });
+  stage.addEventListener('pointerdown', e => { steer(e); if (!RM && !e.target.closest('.st-ui') && !ren.classList.contains('jump')) ren.classList.add('jump'); });
+  ren.addEventListener('animationend', () => ren.classList.remove('jump'));
+  new IntersectionObserver(es => es.forEach(e => stage.classList.toggle('off', !e.isIntersecting))).observe(stage);
+}
+const lampEnd = $('.bwend');
+if (lampEnd && FINE && !RM) lampEnd.addEventListener('pointermove', e => { const r = lampEnd.getBoundingClientRect(); lampEnd.style.setProperty('--lx', e.clientX - r.left + 'px'); lampEnd.style.setProperty('--ly', e.clientY - r.top + 'px'); }, { passive: true });
 
 /* ---- characters step in ---- */
 afterIntro(() => $$('.pop[data-solo]').forEach(p => p.classList.add('on')));
