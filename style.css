@@ -683,3 +683,15 @@ background:radial-gradient(900px 600px at 85% 45%,rgba(67,230,223,.06),transpare
 
 .soonline{margin-top:14px}
 .card .tag+.tag{margin-top:6px}
+
+/* Last Light: the holiday update */
+.winter{background:linear-gradient(180deg,rgba(120,175,255,.10),rgba(120,175,255,.02))}
+.winter .video{max-width:900px;margin:0 auto}
+.doors{list-style:none;margin:34px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.doors li{flex:0 1 270px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.doors img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.doors div{padding:14px 16px 16px}
+.doors time{display:inline-block;padding:3px 10px;border-radius:999px;background:#a3282f;color:#fff;font-size:12px;font-weight:700}
+.doors b{display:block;margin-top:9px;color:var(--head);font-size:17px}
+.doors span{display:block;color:var(--muted);font-size:14px}
+@media (max-width:620px){.doors{gap:12px}.doors li{flex:0 1 calc(50% - 6px)}.doors div{padding:11px 12px 13px}.doors b{font-size:15px}}
