@@ -680,3 +680,6 @@ background:radial-gradient(900px 600px at 85% 45%,rgba(67,230,223,.06),transpare
 @keyframes creep2{50%{translate:10% 0}}
 @media (max-width:520px){.beasts{gap:12px}.bpic{height:200px;--u:calc(var(--k)*.68px)}.bbody{padding:6px 14px 16px}.t-bw .bbody h3{font-size:28px}.bbody p{font-size:14.5px}.stage{--ui:132px}.st-ui{padding:0 12px}.st-tabs{gap:7px;flex-wrap:nowrap}.st-tabs button{padding:8px 11px 10px;font-size:20px;white-space:nowrap}.st-tip{font-size:15px;line-height:1.35}.bwend{padding:80px 0 260px}}
 @media (prefers-reduced-motion:reduce){.sp,.ly,.kiteset,.dg i{animation:none!important}}
+
+.soonline{margin-top:14px}
+.card .tag+.tag{margin-top:6px}
